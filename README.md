@@ -1,13 +1,8 @@
-# purpletardis-pages
+# Purpletardis
 
-Static landing page for `purpletardis.xyz`.
+This repository publishes the Media Center Backup homepage, app information,
+privacy policy and terms of service at `https://purpletardis.xyz/`.
 
-This repository hosts the public front door for the Purpletardis media setup.
-
-This repo is public, so keep it free of secrets, credentials, private IPs, and runtime-only config.
-
-The first version is intentionally small:
-- clear brand
-- one primary action
-- simple links to the services that will be exposed later
-- easy deployment with `git push`
+GitHub Pages deploys the root of `main`. Preserve the custom domain, Google
+site verification tag and existing app and policy URLs. Keep credentials,
+private addresses and runtime configuration out of this public repository.
